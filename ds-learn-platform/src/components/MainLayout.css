@@ -1,0 +1,84 @@
+.main-layout {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+.top-bar {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    border-bottom: 1px solid #e9ecef;
+    background-color: #f8f9fa;
+    flex-shrink: 0;
+}
+
+.app-branding h1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #343a40;
+    margin: 0;
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.view-toggles {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.view-toggles button {
+    background: none;
+    border: 1px solid transparent;
+    padding: 0.4rem;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #495057;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.view-toggles button:hover {
+    background-color: #e9ecef;
+    color: #212529;
+}
+
+.view-toggles button:active {
+    background-color: #dee2e6;
+}
+
+.panels-container {
+    flex: 1;
+    overflow: hidden;
+}
+
+.resize-handle-vertical {
+    width: 4px;
+    background-color: #e9ecef;
+    cursor: col-resize;
+    transition: background-color 0.2s;
+}
+
+.resize-handle-vertical:hover,
+.resize-handle-vertical:active {
+    background-color: #3b82f6;
+}
+
+.resize-handle-horizontal {
+    height: 4px;
+    background-color: #e9ecef;
+    cursor: row-resize;
+    transition: background-color 0.2s;
+}
+
+.resize-handle-horizontal:hover,
+.resize-handle-horizontal:active {
+    background-color: #3b82f6;
+}

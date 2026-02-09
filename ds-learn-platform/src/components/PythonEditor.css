@@ -1,0 +1,105 @@
+.python-editor-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #1e1e1e;
+    border-top: 1px solid #333;
+}
+
+.editor-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: #252526;
+    border-bottom: 1px solid #333;
+    color: #cccccc;
+}
+
+.editor-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.run-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #2ea043;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.run-button.icon-only {
+    padding: 0.4rem;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.run-button:hover {
+    background-color: #2c974b;
+}
+
+.run-button:disabled {
+    background-color: #238636;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.monaco-wrapper {
+    flex: 1;
+    min-height: 0;
+}
+
+.terminal-pane {
+    background-color: #1e1e1e;
+    border-top: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-pane.closed {
+    height: auto;
+}
+
+.terminal-pane.open {
+    flex: 1;
+    /* Take remaining space */
+    border-top: 2px solid #333;
+    min-height: 0;
+}
+
+.terminal-header {
+    padding: 0.4rem 1rem;
+    background-color: #2d2d2d;
+    color: #cccccc;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.terminal-header:hover {
+    background-color: #3e3e42;
+}
+
+.terminal-output {
+    flex: 1;
+    margin: 0;
+    padding: 1rem;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    overflow: auto;
+    white-space: pre-wrap;
+}
